@@ -1,0 +1,55 @@
+
+body {
+    width: 100%;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    background-image: url("https://tisedu.uz/static/media/ochiq%20eshiklar%20kuni.434d54891983fae2d0dd.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.main{
+    height: 85%;
+    width: 100%;
+    display: flex;
+    align-items: center;justify-content: space-around;
+
+}
+.box1 {
+    background: linear-gradient(to right, #544e67 40%, #422877 60%);
+    text-align: center;
+    width: 90%;
+    height: 15%;
+}
+
+ h1 {
+    font-size: 32px;
+}
+
+ p {
+    font-size: 16px;
+}
+ .box2 p {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     text-align: center;
+     font-size: 20px;
+ }
+ .box2 {
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     text-align: center;
+     width: 400px;
+     height: 300px;
+     border: 4px solid #29375a;
+     border-radius: 15px;
+     color: white;
+     background-color: rgba(119, 115, 115, 0.42);
+ }
+

@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial;
+    background: mistyrose;
+    text-align: center;
+}
+.box1 {
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    display: inline-block;
+
+}
+iframe {
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    background: linear-gradient(80deg, mediumpurple, plum, moccasin);
+    color: white;
+    border-radius: 5px;
+}
+h1 {
+    padding: 10px;
+}
+

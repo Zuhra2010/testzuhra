@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #333;
+}
+
+.box1 {
+    position: relative;
+    width: 600px;
+    height: 800px;
+    background: #444;
+    border: 10px solid #222;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.box5 {
+    position: absolute;
+    width: 10px;
+    height: 100px;
+    background: #fff;
+    left: 50%;
+    top: 0;
+    transform: translateX(-50%);
+    animation: box5 2s linear infinite;
+}
+
+@keyframes box5 {
+    0% {
+        top: 0;
+    }
+    100% {
+        top: 100%;
+    }
+}
+
+
+.box2 {
+    top: 100%;
+    left: 35%;
+    background-image: url("http://192.168.68.82:5000/static/29-project/photo_2024-11-11_18-02-55.jpg");
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    width: 60px;
+    height: 100px;
+    animation: box2 5s linear infinite;
+}
+
+.box3 {
+    top: 100%;
+    left: 50%;
+    background-image: url("http://192.168.68.82:5000/static/29-project/photo_2024-11-11_18-03-04.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 60px;
+    height: 100px;
+    position: absolute;
+    animation: box3 6s linear infinite;
+}
+
+.box4 {
+    top: 100%;
+    left: 65%;
+    background-image: url("http://192.168.68.82:5000/static/29-project/photo_2024-11-11_18-03-06.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 290% 119%;
+    border-radius: 23px;
+    width: 60px;
+    height: 100px;
+    position: absolute;
+    animation: box4 4.5s linear infinite;
+}
+
+@keyframes box2 {
+    0% {
+        top: 100%;
+    }
+    100% {
+        top: -100px;
+    }
+}
+
+@keyframes box3 {
+    0% {
+        top: 100%;
+    }
+    100% {
+        top: -100px;
+    }
+}
+
+@keyframes box4 {
+    0% {
+        top: 100%;
+    }
+    100% {
+        top: -100px;
+    }
+}
+
+.box8 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: repeating-linear-gradient(90deg, #0a0, #0a0 10px, #060 10px, #060 20px);
+    z-index: -1;
+}

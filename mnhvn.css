@@ -1,0 +1,116 @@
+body {
+    background-color: #f5f5f5;
+    background-image: url(https://i.pinimg.com/originals/90/d3/69/90d369307d0a2cac8dd2cea650f4f797.jpg);
+    background-size: cover;
+}
+#main h1 {
+    text-align: center;
+    color: #00d0d8;
+}
+.for_input {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: #00a6ff;
+    align-self: center;
+}
+
+.for_input:hover {
+    transition-duration: 0.5s;
+
+    box-shadow: 0 0 20px 3px #00a6ff;
+}
+
+.for_input label {
+    margin: 20px 0 5px 9px;
+    font-family: "Roboto";
+}
+
+.for_input input {
+    background-color: rgba(0, 0, 0, 0.7);
+    color: #faf8f8;
+    padding: 10px;
+    height: 35px;
+    border-radius: 20px;
+    border: none;
+    margin-top: 10px;
+}
+
+.for_input input::placeholder {
+    color: white;
+}
+
+.for_input input:focus {
+    outline-style: none;
+}
+
+.for_input select {
+    padding: 6px;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 150px;
+    border-radius: 6px;
+    color: white;
+}
+
+.input_date {
+    width: 40%;
+    cursor: pointer;
+}
+
+.checkbox {
+    margin: 20px 0 0 0;
+    display: flex;
+    align-items: center;
+}
+
+.checkbox label {
+    margin: 0 20px 0 10px;
+}
+
+.checkbox .input_checkbox {
+    width: 20px;
+    height: 20px;
+    margin-top: 0;
+}
+
+.number {
+    width: 40%;
+}
+
+.show_password {
+    margin-top: 10px;
+    display: flex;
+    height: 20px;
+    width: 200px;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.for_input .show_password input {
+    width: 20px;
+    height: 20px;
+    margin-top: 0;
+}
+
+.input_submit {
+    margin: 10px;
+    cursor: pointer;
+}
+
+.input_submit:hover {
+    transition-duration: 1s;
+    box-shadow: 0 0 25px 0 rgba(0, 0, 0, 0.7);;
+}
+
+.show_password label {
+    margin: 0;
+}
+
+.error {
+    color: darkred;
+    font-weight: 900;
+    display: none;
+}

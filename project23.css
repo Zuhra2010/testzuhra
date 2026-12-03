@@ -1,0 +1,34 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.box{
+    position: relative;
+    animation-name: animatsiya;
+    animation-duration: 4s;
+    animation-delay: 2s;
+    animation-iteration-count: infinite;
+    width: 100px;
+    height: 100px;
+    border: 1px solid black;
+    background-color: blue;
+}
+@keyframes animatsiya {
+    0% {
+        transform: rotate(90deg);
+        background-color: blue;
+        left: 200px;
+    }
+    100% {
+        transform: rotate(180deg);
+        background-color: red;
+        left: 400px;
+    }
+}

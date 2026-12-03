@@ -1,0 +1,67 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.div {
+    display: flex;
+    flex-direction: column;
+}
+body {
+    width: 1900px;
+    height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.box {
+    background-color: rgba(72, 61, 139, 0.84);
+    width: 600px;
+    height: 300px;
+    font-size: 13px;
+    text-align: center;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+h3 {
+    display: flex;
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    font-family: "Comic Sans MS";
+
+}
+input {
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    width: 400px;
+    height: 40px;
+    border-radius: 10px;
+    color: white;
+}
+.input {
+    width: 400px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    align-self: center;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.76);
+    color: white;
+
+}
+input::placeholder {
+    color: silver;
+    text-align: center;
+}
+.input {
+    width: 100px;
+    text-align: center;
+    padding: 0;
+
+}

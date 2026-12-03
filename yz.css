@@ -1,0 +1,54 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+}
+
+.box {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-around;
+    background-color: greenyellow;
+}
+
+.item {
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    align-items: start;
+}
+
+.menu1 {
+    width: 100%;
+    height: 33%;
+    display: flex;
+
+    justify-content: start;
+    align-items: start;
+}
+
+.menu2 {
+    width: 100%;
+    height: 34%;
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.menu3 {
+    width: 100%;
+    height: 33%;
+    display: flex;
+
+    justify-content: end;
+    align-items: end;
+}

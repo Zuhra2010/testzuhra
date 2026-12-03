@@ -1,0 +1,35 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    gap: 80px;
+    background: linear-gradient(120deg, #4829b9, #a644ad);
+}
+
+.box {
+    width: 11%;
+    height: 20%;
+    background: #fff;
+    color: #000;
+    font-size: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+    border-radius: 71px;
+    transition: transform 0.5s, background 0.5s;
+}
+
+.box:nth-child(1):hover {
+    transform: rotate(15deg) scale(1.1);
+    background: #dd12f3;
+    color: #fff;
+}
+.box:nth-child(2):hover {
+    transform: rotate(-15deg) scale(1.1);
+    background: #ff2f2f;
+    color: #fff;
+}
+
